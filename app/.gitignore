@@ -1,0 +1,40 @@
+/build
+
+#
+# Generated files
+#
+bin/
+gen/
+.idea/
+.gradle/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.navigation/
+gradlew
+gradlew.bat
+
+#
+# Build artifacts
+#
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+classes/
+
+#
+# Log files
+#
+*.log
+
+#
+# OS generated files (macOS, Windows, Linux)
+#
+.DS_Store
+Thumbs.db
+desktop.ini
